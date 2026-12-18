@@ -1,0 +1,17 @@
+{
+  "name": "ara1885-trip-photo-organizer",
+  "version": "1.0.0",
+  "description": "Trip Photo Organizer: trip photo days, places and backup planner. Trilingual EN/PT/ES, local-only, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
