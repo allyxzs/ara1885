@@ -1,0 +1,25 @@
+{
+  "photos": [
+    {
+      "file": "IMG_0001.jpg",
+      "day": "2026-12-10",
+      "place": "Lisbon",
+      "mb": 6.2,
+      "backedUp": true
+    },
+    {
+      "file": "IMG_0002.jpg",
+      "day": "2026-12-10",
+      "place": "Lisbon",
+      "mb": 5.8,
+      "backedUp": false
+    },
+    {
+      "file": "IMG_0003.jpg",
+      "day": "2026-12-11",
+      "place": "Sintra",
+      "mb": 7.1,
+      "backedUp": false
+    }
+  ]
+}
